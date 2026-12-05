@@ -1,39 +1,91 @@
-# 🎓 Scholarship Mentorship API
-🚧 **In Development...**
 
----
+# 🎓 Scholarship Mentorship Platform API
 
-A backend RESTful API designed to manage scholarship applications, courses, mentee payments, public feedback, and email/in-app notifications. Built with **.NET 10** using **ASP.NET Core Minimal APIs**, **Entity Framework Core**, and **PostgreSQL**.
+A RESTful API for a scholarship mentorship platform designed to help students discover scholarship opportunities and receive guidance throughout the application process.
 
-The project uses a **feature-based folder structure** to keep endpoints, models, and business logic grouped by domain.
+## ✨ Features
 
----
+- **Authentication & Authorization:** Registration, login, email confirmation, password recovery, and role-based access control.
+- **Scholarships:** Browse, filter, and manage scholarship opportunities.
+- **Applications:** Submit and manage scholarship applications.
+- **User Management:** Different access levels for Applicants, Mentors, and Administrators.
+- **Payment Tracking:** Manage payment records and verification.
+- **Email Notifications:** Account confirmation and password recovery emails.
+- **In-App Notifications:** Manage platform notifications.
+- **Document Uploads:** Handle application documents and attachments.
+- **Data Validation:** Request validation using FluentValidation.
 
-## Features
+## 🛠️ Tech Stack
 
-* **Authentication & Authorization:** Secure user registration, authentication, and role management (Applicant, Mentor, Admin) using ASP.NET Core Identity and JWT tokens.
-* **Data Validation:** Request validation powered by **FluentValidation** to ensure domain integrity before hitting service layers.
-* **Scholarship Management:** Endpoints for browsing, filtering, and applying to scholarship programs.
-* **Courses:** Endpoints for managing available courses and related academic details.
-* **Payment Tracking:** Recording and tracking fees paid by mentees.
-* **Public Feedback:** Open endpoints allowing visitors and platform users to submit feedback and suggestions.
-* **Notifications & Email:** Services and endpoints to send emails and store user notifications.
-* **Document & File Storage:** Handling file uploads and attachments for application submissions.
+- **Language:** C#
+- **Framework:** .NET 10, ASP.NET Core Minimal APIs
+- **Database:** PostgreSQL
+- **ORM:** Entity Framework Core
+- **Authentication:** ASP.NET Core Identity, JWT
+- **Validation:** FluentValidation
+- **API Documentation:** OpenAPI / Scalar
 
----
 
-## Tech Stack
+## 📁 Project Structure
 
-* **Framework:** .NET 10 (`net10.0`) / ASP.NET Core Minimal APIs
-* **Database:** PostgreSQL
-* **ORM:** Entity Framework Core
-* **Security:** ASP.NET Core Identity & JWT Bearer
-* **Docs/Testing:** OpenAPI (Swagger / Scalar)
+```text
+ScholarshipPlatform/
+├── Authentication/
+│   └── Dtos/
+├── Common/
+│   └── Exceptions/
+├── Courses/
+│   └── Dtos/
+├── Data/
+├── Email/
+├── Feedbacks/
+│   └── Dtos/
+├── Migrations/
+├── Notifications/
+│   └── Dtos/
+├── Payments/
+│   └── Dtos/
+├── ScholarshipApplications/
+│   └── Dtos/
+├── Scholarships/
+│   └── Dtos/
+├── Storage/
+├── SuccessStories/
+│   └── Dtos/
+├── Users/
+│   └── Dtos/
+├── App_Data/
+├── assets/
+├── wwwroot/
+├── Program.cs
+└── ScholarshipPlatform.csproj
+```
 
----
+### Folder Overview
 
-## 👤 Author
+| Folder | Description |
+|---|---|
+| `Authentication/` | Authentication, JWT and account recovery |
+| `Common/` | Shared components and global exception handling |
+| `Courses/` | Course management |
+| `Data/` | Database context and configuration |
+| `Email/` | Email sending services |
+| `Feedbacks/` | Feedback management |
+| `Migrations/` | Entity Framework Core database migrations |
+| `Notifications/` | Notifications and newsletter subscriptions |
+| `Payments/` | Payment management |
+| `ScholarshipApplications/` | Scholarship application workflows |
+| `Scholarships/` | Scholarship management |
+| `Storage/` | File storage abstraction and local implementation |
+| `SuccessStories/` | Scholarship success stories |
+| `Users/` | User management and document handling |
+| `App_Data/` | Application data and uploaded user documents |
+| `wwwroot/` | Static files and public uploads |
+| `assets/` | Project-related assets |
 
-* **Lucas Katalahali**
-* [LinkedIn](https://www.linkedin.com/in/lucas-katalahali/)
-* [GitHub](https://github.com/Lucaskatalahali)
+
+## 👨‍💻 Author
+
+**Lucas Katalahali**
+
+[LinkedIn](https://www.linkedin.com/in/lucas-katalahali/)
